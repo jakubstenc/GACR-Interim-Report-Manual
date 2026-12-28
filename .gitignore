@@ -1,0 +1,54 @@
+# =============================================================================
+# Personal & Internal Grant Data Protection (NEVER publish to GitHub)
+# =============================================================================
+
+# Annual interim & final report folders (current and all future years)
+00_Pokyny_a_metodika/
+commented_version/
+20[0-9][0-9]_*
+*[Pp]rubezna_zprava*/
+*[Zz]averecna_zprava*/
+*[Pp]okyny*/
+
+# Accounting, payroll, GRIS submissions, DMPs & internal correspondence
+# (Protected even if temporarily saved in the root directory)
+*PRF_01_*
+*MIS_SLR*
+*SLR_*
+*_DZ.pdf
+*_DZ_*.pdf
+*_ZZ.pdf
+*_ZZ_*.pdf
+*DMP_*
+*[Zz]mena_terminu*
+*zprava-2.pdf
+*zprava-3.pdf
+*zprava_*.pdf
+*_draft.pdf
+*komentar*
+Gmail*
+*[Ee]mail*
+*[Ss]tenc*
+
+# =============================================================================
+# Local Workspace, Agent, Editor, OS & Sync Metadata
+# =============================================================================
+.swarmlab/
+.claude/
+.gemini/
+.vscode/
+.idea/
+*.code-workspace
+
+# Office temporary lock files
+~$*
+.~lock.*
+
+# OS & ownCloud sync artifacts
+.DS_Store
+Thumbs.db
+._*
+*conflicted copy*
+.sync_*
+.csync_journal.db*
+.owncloudsync.log*
